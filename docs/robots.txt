@@ -1,0 +1,5 @@
+# Canonical: https://joranemla.github.io/system-prompts-ai-tools/
+User-agent: *
+Allow: /
+
+Sitemap: https://joranemla.github.io/system-prompts-ai-tools/sitemap.xml
